@@ -66,7 +66,7 @@ LibraFlow/
 ### 1. Clone Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ankitkumar7372/LibraFlow
 ```
 
 ### 2. Backend Setup
